@@ -1,0 +1,25 @@
+hour_key,hour_24,hour_12_label,day_period
+0,00:00,12 AM,Night
+1,01:00,1 AM,Night
+2,02:00,2 AM,Night
+3,03:00,3 AM,Night
+4,04:00,4 AM,Night
+5,05:00,5 AM,Morning
+6,06:00,6 AM,Morning
+7,07:00,7 AM,Morning
+8,08:00,8 AM,Morning
+9,09:00,9 AM,Morning
+10,10:00,10 AM,Morning
+11,11:00,11 AM,Morning
+12,12:00,12 PM,Afternoon
+13,13:00,1 PM,Afternoon
+14,14:00,2 PM,Afternoon
+15,15:00,3 PM,Afternoon
+16,16:00,4 PM,Afternoon
+17,17:00,5 PM,Evening
+18,18:00,6 PM,Evening
+19,19:00,7 PM,Evening
+20,20:00,8 PM,Evening
+21,21:00,9 PM,Night
+22,22:00,10 PM,Night
+23,23:00,11 PM,Night

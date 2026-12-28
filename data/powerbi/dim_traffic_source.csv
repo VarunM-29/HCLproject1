@@ -1,0 +1,17 @@
+source_key,channel,utm_source,utm_medium,utm_campaign
+1,Direct,direct,(none),(direct)
+2,Email,newsletter,email,july_digest
+3,Paid Social,linkedin,paid_social,ops_leaders_q3
+4,Organic Search,google,organic,(not set)
+5,Paid Social,meta,paid_social,retargeting_cart
+6,Paid Search,bing,cpc,q3_wms_nonbrand
+7,Paid Search,google,cpc,q3_wms_nonbrand
+8,Organic Search,bing,organic,(not set)
+9,Paid Search,google,cpc,q3_brand_search
+10,Email,automation,email,cart_abandon_seq
+11,Organic Social,youtube,social,product_tours
+12,Referral,g2.com,referral,(not set)
+13,Email,newsletter,email,aug_feature_drop
+14,Referral,supplychaindigest.com,referral,(not set)
+15,Organic Social,linkedin,social,(not set)
+16,Referral,partner-portal,referral,q3_partner

@@ -1,0 +1,172 @@
+// =============================================================================
+// Project 28: Website Traffic and User Behaviour Analysis
+// File      : powerbi/dax_measures.dax
+// Purpose   : Production DAX measure library for Power BI Desktop (.pbix)
+// =============================================================================
+
+// ---------- CORE TRAFFIC KPIs (respect Bot slicer automatically) ----------
+
+Total Sessions =
+COUNTROWS(fact_sessions)
+
+Human Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[is_bot] = 0
+)
+
+Bot Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[is_bot] = 1
+)
+
+Bot Session Share % =
+DIVIDE([Bot Sessions], [Total Sessions], 0)
+
+Unique Visitors =
+DISTINCTCOUNT(fact_sessions[user_key])
+
+Total Page Hits =
+SUM(fact_sessions[event_count])
+
+Pages per Session =
+DIVIDE([Total Page Hits], [Total Sessions], 0)
+
+Avg Session Duration (Sec) =
+AVERAGE(fact_sessions[session_duration_sec])
+
+Avg Session Duration Formatted =
+VAR TotalSec = ROUND([Avg Session Duration (Sec)], 0)
+VAR Mins = INT(TotalSec / 60)
+VAR Secs = MOD(TotalSec, 60)
+RETURN
+    FORMAT(Mins, "0") & "m " & FORMAT(Secs, "00") & "s"
+
+Avg Page Load (ms) =
+AVERAGE(fact_sessions[avg_page_load_ms])
+
+// ---------- BOUNCE & ENGAGEMENT METRICS ----------
+
+Bounce Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[is_bounce] = 1
+)
+
+Bounce Rate % =
+DIVIDE([Bounce Sessions], [Total Sessions], 0)
+
+Engaged Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[is_engaged_session] = 1
+)
+
+Engagement Rate % =
+DIVIDE([Engaged Sessions], [Total Sessions], 0)
+
+Engaged Single-Page Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[event_count] = 1,
+    fact_sessions[is_engaged_session] = 1
+)
+
+// ---------- CONVERSION & REVENUE METRICS ----------
+
+Converted Sessions =
+CALCULATE(
+    COUNTROWS(fact_sessions),
+    fact_sessions[is_converted] = 1
+)
+
+Conversion Rate % =
+DIVIDE([Converted Sessions], [Total Sessions], 0)
+
+Total Revenue USD =
+SUM(fact_sessions[revenue_usd])
+
+Revenue per Session =
+DIVIDE([Total Revenue USD], [Total Sessions], 0)
+
+Avg Order Value (AOV) =
+VAR Orders =
+    CALCULATE(
+        COUNTROWS(fact_sessions),
+        fact_sessions[revenue_usd] > 0
+    )
+RETURN
+    DIVIDE([Total Revenue USD], Orders, 0)
+
+// ---------- FUNNEL METRICS ----------
+
+Funnel S1 Landing =
+[Total Sessions]
+
+Funnel S2 Product View =
+SUM(fact_sessions[reached_product])
+
+Funnel S3 Pricing / Cart =
+SUM(fact_sessions[reached_pricing_cart])
+
+Funnel S4 Checkout Start =
+SUM(fact_sessions[reached_checkout])
+
+Funnel S5 Conversion =
+[Converted Sessions]
+
+Drop-Off S1 to S2 % =
+1 - DIVIDE([Funnel S2 Product View], [Funnel S1 Landing], 0)
+
+Drop-Off S2 to S3 % =
+1 - DIVIDE([Funnel S3 Pricing / Cart], [Funnel S2 Product View], 0)
+
+Drop-Off S3 to S4 % =
+1 - DIVIDE([Funnel S4 Checkout Start], [Funnel S3 Pricing / Cart], 0)
+
+Drop-Off S4 to S5 % =
+1 - DIVIDE([Funnel S5 Conversion], [Funnel S4 Checkout Start], 0)
+
+// ---------- EVENT-LEVEL PAGE METRICS ----------
+
+Pageviews (Events) =
+COUNTROWS(clean_web_events)
+
+Page Entrances =
+SUM(clean_web_events[is_entrance])
+
+Page Exits =
+SUM(clean_web_events[is_exit])
+
+Exit Rate % =
+DIVIDE([Page Exits], [Pageviews (Events)], 0)
+
+Avg Scroll Depth % =
+AVERAGE(clean_web_events[scroll_depth_pct]) / 100
+
+// ---------- TIME INTELLIGENCE ----------
+
+Sessions 7D Rolling Avg =
+VAR MaxDate = MAX(dim_date[full_date])
+RETURN
+    CALCULATE(
+        AVERAGEX(VALUES(dim_date[full_date]), [Total Sessions]),
+        DATESINPERIOD(dim_date[full_date], MaxDate, -7, DAY)
+    )
+
+Sessions Previous Month =
+CALCULATE([Total Sessions], DATEADD(dim_date[full_date], -1, MONTH))
+
+Sessions MoM % =
+DIVIDE([Total Sessions] - [Sessions Previous Month], [Sessions Previous Month], 0)
+
+// ---------- DYNAMIC DASHBOARD TITLES ----------
+
+Selected Bot Filter Label =
+IF(
+    ISFILTERED(fact_sessions[is_bot]),
+    IF(SELECTEDVALUE(fact_sessions[is_bot], -1) = 0, "Human Traffic Only",
+        IF(SELECTEDVALUE(fact_sessions[is_bot], -1) = 1, "Bot Traffic Only", "All Traffic")),
+    "All Traffic (Human + Bot)"
+)

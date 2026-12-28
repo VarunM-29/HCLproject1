@@ -1,0 +1,17 @@
+device_key,device_category,os_name,browser_name
+1,Desktop,Windows,Chrome
+2,Mobile,iOS,Mobile Safari
+3,Desktop,macOS,Safari
+4,Desktop,macOS,Chrome
+5,Mobile,Android,Chrome Mobile
+6,Desktop,Windows,Edge
+7,Tablet,Android,Chrome Tablet
+8,Tablet,iPadOS,iPad Safari
+9,Desktop,Linux,Firefox
+10,Bot,Unknown,SemrushBot
+11,Bot,Unknown,Bingbot
+12,Bot,Unknown,python-requests
+13,Bot,Unknown,curl
+14,Bot,Unknown,Googlebot
+15,Bot,Unknown,AhrefsBot
+16,Bot,Unknown,HeadlessChrome

@@ -1,0 +1,38 @@
+{
+  "name": "NovaCart Web Analytics Theme",
+  "dataColors": [
+    "#1F4E78",
+    "#0D9488",
+    "#F59E0B",
+    "#6366F1",
+    "#EF4444",
+    "#10B981",
+    "#64748B",
+    "#8B5CF6"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1F4E78",
+  "good": "#0D9488",
+  "neutral": "#F59E0B",
+  "bad": "#DC2626",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "fontSize": 24, "color": { "solid": { "color": "#0F172A" } } }],
+        "categoryLabels": [{ "fontSize": 11, "color": { "solid": { "color": "#64748B" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F8FAFC" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

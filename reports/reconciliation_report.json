@@ -1,0 +1,199 @@
+{
+  "overall_status": "PASS",
+  "reconciliation_checks": [
+    {
+      "metric": "total_sessions",
+      "python_value": 6396,
+      "sql_window_value": 6396,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_sessions",
+      "python_value": 5973,
+      "sql_window_value": 5973,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "bot_sessions",
+      "python_value": 423,
+      "sql_window_value": 423,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_bounces",
+      "python_value": 3069,
+      "sql_window_value": 3069,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_s2_product",
+      "python_value": 2471,
+      "sql_window_value": 2471,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_s3_pricing",
+      "python_value": 1447,
+      "sql_window_value": 1447,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_s4_checkout",
+      "python_value": 653,
+      "sql_window_value": 653,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_s5_convert",
+      "python_value": 344,
+      "sql_window_value": 344,
+      "difference": 0.0,
+      "status": "PASS"
+    },
+    {
+      "metric": "human_revenue",
+      "python_value": 267624.0,
+      "sql_window_value": 267624.0,
+      "difference": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "channel_summary_sql": [
+    {
+      "channel": "Organic Search",
+      "sessions": 1811,
+      "bounces": 981,
+      "bounce_rate_pct": 54.17,
+      "conversions": 91,
+      "revenue_usd": 68378.0
+    },
+    {
+      "channel": "Paid Search",
+      "sessions": 1142,
+      "bounces": 569,
+      "bounce_rate_pct": 49.82,
+      "conversions": 78,
+      "revenue_usd": 69127.0
+    },
+    {
+      "channel": "Direct",
+      "sessions": 988,
+      "bounces": 477,
+      "bounce_rate_pct": 48.28,
+      "conversions": 65,
+      "revenue_usd": 49751.0
+    },
+    {
+      "channel": "Paid Social",
+      "sessions": 632,
+      "bounces": 370,
+      "bounce_rate_pct": 58.54,
+      "conversions": 24,
+      "revenue_usd": 21486.0
+    },
+    {
+      "channel": "Referral",
+      "sessions": 516,
+      "bounces": 230,
+      "bounce_rate_pct": 44.57,
+      "conversions": 42,
+      "revenue_usd": 34876.0
+    },
+    {
+      "channel": "Email",
+      "sessions": 490,
+      "bounces": 206,
+      "bounce_rate_pct": 42.04,
+      "conversions": 40,
+      "revenue_usd": 22729.0
+    },
+    {
+      "channel": "Organic Social",
+      "sessions": 394,
+      "bounces": 236,
+      "bounce_rate_pct": 59.9,
+      "conversions": 4,
+      "revenue_usd": 1277.0
+    }
+  ],
+  "top_10_pages_sql": [
+    {
+      "page_path": "/",
+      "pageviews": 1740,
+      "unique_visitors": 1241,
+      "entrances": 1738,
+      "exits": 763
+    },
+    {
+      "page_path": "/blog/inventory-guide",
+      "pageviews": 923,
+      "unique_visitors": 768,
+      "entrances": 922,
+      "exits": 560
+    },
+    {
+      "page_path": "/blog/logistics-kpis",
+      "pageviews": 887,
+      "unique_visitors": 728,
+      "entrances": 887,
+      "exits": 536
+    },
+    {
+      "page_path": "/landing/summer-promo",
+      "pageviews": 823,
+      "unique_visitors": 697,
+      "entrances": 823,
+      "exits": 335
+    },
+    {
+      "page_path": "/blog/warehouse-automation",
+      "pageviews": 814,
+      "unique_visitors": 691,
+      "entrances": 812,
+      "exits": 483
+    },
+    {
+      "page_path": "/pricing",
+      "pageviews": 795,
+      "unique_visitors": 679,
+      "entrances": 20,
+      "exits": 268
+    },
+    {
+      "page_path": "/cart",
+      "pageviews": 701,
+      "unique_visitors": 590,
+      "entrances": 14,
+      "exits": 397
+    },
+    {
+      "page_path": "/landing/enterprise-supply",
+      "pageviews": 619,
+      "unique_visitors": 553,
+      "entrances": 618,
+      "exits": 259
+    },
+    {
+      "page_path": "/products/demand-planner",
+      "pageviews": 575,
+      "unique_visitors": 510,
+      "entrances": 16,
+      "exits": 167
+    },
+    {
+      "page_path": "/products/barcode-kit",
+      "pageviews": 562,
+      "unique_visitors": 503,
+      "entrances": 11,
+      "exits": 171
+    }
+  ],
+  "sampled_visitors_count": 20
+}

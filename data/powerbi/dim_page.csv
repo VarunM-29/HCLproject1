@@ -1,0 +1,30 @@
+page_key,page_path,page_title,page_category,funnel_stage_num,funnel_stage_name
+1,/order-confirmation,Order Confirmation,Conversion,5,Conversion
+2,/,Home Page,Home,1,Landing
+3,/blog/logistics-kpis,10 Essential Logistics KPIs,Blog,1,Landing
+4,/blog/warehouse-automation,Warehouse Automation Trends,Blog,1,Landing
+5,/products/track-sensor,IoT Fleet Track Sensor,Product,2,Product View
+6,/landing/summer-promo,Summer Promo Landing,Campaign Landing,1,Landing
+7,/blog/inventory-guide,Inventory Optimization Guide,Blog,1,Landing
+8,/cart,Shopping Cart,Commercial,3,Pricing / Cart
+9,/products/wms-pro,WMS Pro Platform,Product,2,Product View
+10,/demo-booking,Book Live Demo,Conversion Flow,4,Checkout Start
+11,/thank-you,Demo Request Confirmed,Conversion,5,Conversion
+12,/request-quote,Request Custom Quote,Commercial,3,Pricing / Cart
+13,/about,About NovaCart Supply,Company,0,Non-Funnel
+14,/checkout,Checkout,Conversion Flow,4,Checkout Start
+15,/pricing,Pricing & Plans,Commercial,3,Pricing / Cart
+16,/landing/enterprise-supply,Enterprise Supply Chain Landing,Campaign Landing,1,Landing
+17,/login,Customer Portal Login,Account,0,Non-Funnel
+18,/contact,Contact Sales,Company,0,Non-Funnel
+19,/features,Platform Features,Product,2,Product View
+20,/products,All Products,Product,2,Product View
+21,/products/barcode-kit,Smart Barcode Hardware Kit,Product,2,Product View
+22,/products/demand-planner,Demand Planner Suite,Product,2,Product View
+23,/case-studies,Customer Case Studies,Content,2,Product View
+24,/support,Help & Support Center,Support,0,Non-Funnel
+25,/docs/api,Developer API Docs,Documentation,0,Non-Funnel
+26,/robots.txt,Robots TXT,System,0,Non-Funnel
+27,/.env,Blocked Probe (.env),Security Probe,0,Non-Funnel
+28,/xmlrpc.php,Blocked Probe (xmlrpc),Security Probe,0,Non-Funnel
+29,/wp-login.php,Blocked Probe (wp-login),Security Probe,0,Non-Funnel

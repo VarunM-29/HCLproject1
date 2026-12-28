@@ -1,0 +1,6 @@
+# Core ETL, reconciliation, reports, dashboard, and tests require ONLY Python 3.10+ stdlib.
+# Optional packages below are only needed to run notebooks/website_traffic_sessionisation.ipynb interactively.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+jupyter>=1.0
